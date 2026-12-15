@@ -98,6 +98,7 @@ export default function Home() {
           <a href="#services">Services</a>
           <a href="#results">Results</a>
           <a href="#method">Method</a>
+          <a href="/blog/building-a-professional-presence-online">Insights</a>
           <a href="#contact">Contact</a>
         </nav>
         <details className="mobile-menu">
@@ -395,6 +396,7 @@ export default function Home() {
               <h3>Company</h3>
               <a href="#results">Results</a>
               <a href="#method">Method</a>
+              <a href="/blog/building-a-professional-presence-online">Online presence guide</a>
               <a href="#markets">Markets</a>
               <a href="#contact">Contact</a>
             </div>

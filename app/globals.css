@@ -1638,3 +1638,42 @@ p {
 .market-row {
   padding-right: 0;
 }
+
+/* Article pages */
+.article-shell {
+  width: min(860px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 72px 0 96px;
+}
+
+.article-shell h1 {
+  font-size: clamp(2.4rem, 5.2vw, 4rem);
+  line-height: 1.05;
+}
+
+.article-shell h2 {
+  margin-top: 48px;
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+}
+
+.article-shell p {
+  margin-bottom: 18px;
+  font-size: 1.06rem;
+}
+
+.article-lede {
+  color: var(--ink);
+  font-size: clamp(1.15rem, 2vw, 1.32rem);
+  line-height: 1.6;
+}
+
+.faq-item {
+  border-top: 1px solid var(--line);
+  padding: 22px 0 4px;
+}
+
+.article-cta {
+  margin-top: 56px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
